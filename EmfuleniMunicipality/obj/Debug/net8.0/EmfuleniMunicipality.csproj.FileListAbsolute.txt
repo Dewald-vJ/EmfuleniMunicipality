@@ -1,0 +1,14 @@
+C:\Users\Dewald\source\repos\EmfuleniMunicipality\EmfuleniMunicipality\bin\Debug\net8.0\EmfuleniMunicipality.exe
+C:\Users\Dewald\source\repos\EmfuleniMunicipality\EmfuleniMunicipality\bin\Debug\net8.0\EmfuleniMunicipality.deps.json
+C:\Users\Dewald\source\repos\EmfuleniMunicipality\EmfuleniMunicipality\bin\Debug\net8.0\EmfuleniMunicipality.runtimeconfig.json
+C:\Users\Dewald\source\repos\EmfuleniMunicipality\EmfuleniMunicipality\bin\Debug\net8.0\EmfuleniMunicipality.dll
+C:\Users\Dewald\source\repos\EmfuleniMunicipality\EmfuleniMunicipality\bin\Debug\net8.0\EmfuleniMunicipality.pdb
+C:\Users\Dewald\source\repos\EmfuleniMunicipality\EmfuleniMunicipality\obj\Debug\net8.0\EmfuleniMunicipality.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dewald\source\repos\EmfuleniMunicipality\EmfuleniMunicipality\obj\Debug\net8.0\EmfuleniMunicipality.AssemblyInfoInputs.cache
+C:\Users\Dewald\source\repos\EmfuleniMunicipality\EmfuleniMunicipality\obj\Debug\net8.0\EmfuleniMunicipality.AssemblyInfo.cs
+C:\Users\Dewald\source\repos\EmfuleniMunicipality\EmfuleniMunicipality\obj\Debug\net8.0\EmfuleniMunicipality.csproj.CoreCompileInputs.cache
+C:\Users\Dewald\source\repos\EmfuleniMunicipality\EmfuleniMunicipality\obj\Debug\net8.0\EmfuleniMunicipality.dll
+C:\Users\Dewald\source\repos\EmfuleniMunicipality\EmfuleniMunicipality\obj\Debug\net8.0\refint\EmfuleniMunicipality.dll
+C:\Users\Dewald\source\repos\EmfuleniMunicipality\EmfuleniMunicipality\obj\Debug\net8.0\EmfuleniMunicipality.pdb
+C:\Users\Dewald\source\repos\EmfuleniMunicipality\EmfuleniMunicipality\obj\Debug\net8.0\EmfuleniMunicipality.genruntimeconfig.cache
+C:\Users\Dewald\source\repos\EmfuleniMunicipality\EmfuleniMunicipality\obj\Debug\net8.0\ref\EmfuleniMunicipality.dll
